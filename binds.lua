@@ -32,6 +32,12 @@ hl.bind("SUPER + SHIFT + L", function()
   hl.dispatch(hl.dsp.window.move({workspace = '+1'}))
 end)
 
+
+hl.bind("SUPER+A", hl.dsp.workspace.toggle_special("AI"))
+hl.bind("SUPER+D", hl.dsp.workspace.toggle_special("Debugee"))
+hl.bind("SUPER+M", hl.dsp.workspace.toggle_special("Music"))
+hl.bind("SUPER+C", hl.dsp.workspace.toggle_special("Keyboard"))
+
 hl.bind("SUPER + H", hl.dsp.focus({direction = "l"}))
 hl.bind("SUPER + L", hl.dsp.focus({direction = "r"}))
 hl.bind("SUPER + J", hl.dsp.focus({direction = "d"}))
